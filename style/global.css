@@ -20,7 +20,7 @@
     --ff-family: 'Public-sans', sans-serif;
     --label: 500 0.8125rem/100% var(--ff-family);
     --text-sm: 400 0.75rem/100% var(--ff-family);
-    --text-md: 500 1rem/100% var(--ff-family);
+    --text-md: 600 1rem/100% var(--ff-family);
     --text-result: 700 0.875/100% var(--ff-family);
     --title: 600 2.125rem/100% var(--ff-family);
 }

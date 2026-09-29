@@ -25,9 +25,8 @@
         </div>
 
         <form method="post">
-            <fieldset>
-                <Legend>Custos variáveis</Legend>
-                <div class="container-marketplace">
+            <fieldset id="plattaform">
+                    <legend>Plataforma</legend>
                     <div class="select-marketplave">
                         <label>Marketplace</label>
                         <select name="marketplace" id="marketplace">
@@ -39,40 +38,28 @@
                         </select>
                     </div>
 
-                    <div class="select-category">
-                        <label for="category">Categoria</label>
-                        <select name="category" id="category">
-                            <option value="classic">Clássico</option>
-                            <option value="remium">Premium</option>
+                    <div class="select-reputation">
+                        <label for="reputation">Reputação</label>
+                        <select name="reputation" id="reputation">
+                            <option value="red">Vermelho</option>
+                            <option value="orange">Laranja</option>
+                            <option value="yellow">Amarelo</option>
+                            <option value="light-green">Verde claro</option>
+                            <option value="dark-green">Verde escuro</option>
                         </select>
                     </div>
-                </div>
             </fieldset>
-
-            <div class="divider-edge"></div>
         
             <div class="divider-edge"></div>
             
-            <fieldset>
-                <legend>Custos do produto</legend>
-                <div>
-                    <div>
-                        <label for="product-cost">Custo do produto (R$)</label>
-                        <input type="text" name="product-cost" id="product-cost" required>
-                        <div class="error"><img src="assets/icons/alert-circle.svg" alt="icone de alerta">Preencha o campo com o dado solicitado</div>
-                    </div>
-                    <div>
-                        <label for="">Custo da embalagem (R$)</label>
-                        <input type="text" name="packaging-cost" id="packing-cost">
-                    </div>
-                </div>
-
+            <fieldset id="fixed-cost">
+                <legend>Custos fixos</legend>
                 <div>
                     <label for="sale-price">Preço da venda(R$)</label>
-                    <input type="text" name="sale-price" id="sale-price" required>
+                    <input type="text" name="sale-price" id="sale-price" required placeholder="R$0,00">
                     <div class="error"><img src="assets/icons/alert-circle.svg" alt="icone de alerta">Preencha o campo com o dado solicitado</div>
-                </div>
-                <legend>Custos fixos</legend>
+                </div> 
+
                 <div>
                     <label for="product-cost">Custo do produto(R$)</label>
                     <input type="text" name="product-cost" id="product-cost" required placeholder="R$0,00">
@@ -85,14 +72,65 @@
                 </div>
 
                 <div>
-                    <label for="sale-price">Preço da venda(R$)</label>
-                    <input type="text" name="sale-price" id="sale-price" required placeholder="R$0,00">
-                    <div class="error"><img src="assets/icons/alert-circle.svg" alt="icone de alerta">Preencha o campo com o dado solicitado</div>
-                </div>  
-
-                <div>
                     <label for="tax">Imposto (%)</label>
                     <input type="text" name="tax" id="tax" placeholder="R$0,00">
+                </div>
+            </fieldset>
+
+            <div class="divider-edge"></div>
+
+            <fieldset id="variable-cost-ml">
+                <legend>Custos variáveis</legend>
+                <div class="select-category">
+                    <div>
+                        <label for="category">Categoria</label>
+                        <select name="category" id="category">
+                            <option value="classic">Clássico</option>
+                            <option value="remium">Premium</option>
+                        </select>
+                    </div>
+                    <div class="installment">
+                        <div class="installment-quantity">
+                            <label for="installment-quantity">Quantidade de parcelas</label>
+                            <select name="installment-quantity" id="installment-quantity">
+                                <option value="2x">2x</option>
+                                <option value="3x">3x</option>
+                                <option value="4x">4x</option>
+                                <option value="5x">5x</option>
+                                <option value="6x">6x</option>
+                                <option value="7x">7x</option>
+                                <option value="8x">8x</option>
+                                <option value="9x">9x</option>
+                                <option value="10x">10x</option>
+                                <option value="11x">11x</option>
+                                <option value="12x">12x</option>
+                            </select>
+                        </div>
+                        <div class="installment-container">
+                            <div class="container-checkbox">
+                                <input type="checkbox" name="installment" id="installment">
+                            </div>
+                            <span>Oferecer parcelamento custeado pelo vendedor?</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="shipping">Frete</label>
+                    <select name="shipping-ml" id="shipping-ml">
+                        <option value="0-03">0,0kg a 0,3kg</option>
+                        <option value="03-05">0,3kg a 0,5kg</option>
+                        <option value="05-1">0,5kg a 1kg</option>
+                        <option value="1-2">1kg a 2kg</option>
+                        <option value="2-5">2kg a 5kg</option>
+                        <option value="5-9">5kg a 9kg</option>
+                        <option value="9-20">9kg a 20kg</option>
+                        <option value="20-40">20kg a 40kg</option>
+                        <option value="40-80">40kg a 80kg</option>
+                        <option value="80-100">80kg a 100kg</option>
+                        <option value="100-150">100kg a 150kg</option>
+                        <option value="150+">Acima de 150kg</option>
+                    </select>
                 </div>
             </fieldset>
 

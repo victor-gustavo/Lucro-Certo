@@ -27,24 +27,21 @@ main{
             label{
                 text-align: start;
             }
-        }
 
-        fieldset:nth-child(1){
-           .container-marketplace{
-                display: flex;
-                gap: 1rem;
-
-                div{
-                    width: 100%;
-                }
-
-                .select-category{
-                    display: none;
-                }
+            legend{
+                margin-bottom: .75rem;
+                color: var(--btn-color);
+                font: var(--text-md);
             }
         }
 
-        fieldset:nth-child(3){
+        fieldset#plattaform{
+            display: grid;
+            width: 100%;
+            tex
+        }
+
+        fieldset#fixed-cost{
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 1rem;
