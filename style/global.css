@@ -76,6 +76,10 @@ input:required:user-invalid{
     outline: 1px solid #D0021B;
 }
 
+.none{
+    display: none;
+}
+
 
 
 
