@@ -3,7 +3,11 @@ const productCost = document.querySelector('#product-cost')
 const packingCost = document.querySelector('#packing-cost')
 const salePrice = document.querySelector('#sale-price')
 const feeInformation = document.querySelector('#fe-information')
-const categoryMl = document.querySelector('#variable-cost-ml')
+const categoryMl = document.querySelector('.variable-cost-ml')
+const categoryShopee = document.querySelector('.variable-cost-shopee')
+const categoryTiktok = document.querySelector('.variable-cost-tiktok')
+const categoryAmazon = document.querySelector('.variable-cost-amazon')
+
 
 productCost.addEventListener('input', () =>{
     let value = productCost.value
@@ -42,6 +46,9 @@ function formatValue(valor){
 
 function ocultarPlataforma(){
     categoryMl.classList.add('none')
+    categoryShopee.classList.add('none')
+    categoryTiktok.classList.add('none')
+    categoryAmazon.classList.add('none')
     //incluir aqui as outras categorias
 }
 
@@ -51,10 +58,18 @@ marketplace.addEventListener('change', () =>{
     switch(marketplace.value){
         case 'ML':
             categoryMl.classList.remove('none')
-
             break
-
-        //incluir aqui as outras categorias
+        case 'Shopee':
+            categoryShopee.classList.remove('none')
+            break
+        case 'Tiktok':
+            categoryTiktok.classList.remove('none')
+            break
+        case 'Amazon':
+            categoryAmazon.classList.remove('none')
+            break
+        case 'Shein':
+            
         default:
             alert('Não funcionou')
             break
